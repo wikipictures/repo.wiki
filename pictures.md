@@ -23,4 +23,4 @@ afgeronde projecten voor de groepen betonbruggen, houtbruggen en staalbruggen ge
 
 * blalba
 * 2018
-* gemeente ...
+* gemeente werkendam
