@@ -12,6 +12,8 @@ afgeronde projecten voor de groepen betonbruggen, houtbruggen en staalbruggen ge
 * wijk blablalba
 * opdrachtgever gemeente gorinchem
 * tijd x weken
+
+
 ## Hout
 
 ![Img 1973](/uploads/img-1973.jpg "Img 1973")
