@@ -6,9 +6,9 @@ afgeronde projecten voor de groepen betonbruggen, houtbruggen en staalbruggen ge
 
 ## Beton
 
-![20140626 165253](/uploads/20140626-165253.jpg "20140626 165253")
-
-![Bkweg 14 04 2004 B](/uploads/hout/bkweg-14-04-2004-b.jpg "Bkweg 14 04 2004 B")
+![01122010495](/uploads/hout/01122010495.jpg "01122010495")
+![01122010498](/uploads/hout/01122010498.jpg "01122010498")
+![31 10 2009 004](/uploads/hout/31-10-2009-004.jpg "31 10 2009 004")
 * 2014
 * wijk blablalba
 * opdrachtgever gemeente gorinchem
@@ -17,7 +17,7 @@ afgeronde projecten voor de groepen betonbruggen, houtbruggen en staalbruggen ge
 
 ## Hout
 
-![Img 1973](/uploads/img-1973.jpg "Img 1973")
+
 
 * blalba
 * 2018
