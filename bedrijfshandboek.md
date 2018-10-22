@@ -29,7 +29,7 @@ Zodat:
 	-	de Directie een managementmiddel heeft om de situatie met betrekking tot kwaliteit, VGM en CO2-reductie in het kader van risico, kosten- en baten overwegingen te optimaliseren en te beheersen.
 
 
-2.	Toepas¬singsgebied
+2.	Toepassingsgebied
 
 	Het bedrijfszorgsysteem is van toepassing op alle activiteiten van Aannemersbedrijf Damsteegt B.V., Composite Structures B.V., Damsteegt Metaal B.V., Damsteegt Beton B.V. en Balance d’eau B.V. (nader te noemen: DAMSTEEGT/CS/BdE). Voor een beschrijving van de Scope wordt verwezen naar AD-01-07. 
 
@@ -41,7 +41,7 @@ Zodat:
  
 4.	Activiteiten
 
-	In het bedrijfszorgsysteem van DAMSTEEGT/CS/BdE, opgesteld conform de NEN-EN-ISO 9001, NEN-EN 1090-1, VCA** en CO2-Prestatieladder, hebben alle werknemers hun eigen verantwoordelijkheid inzake het op peil houden van de kwaliteit van de geleverde diensten en/of producten. Het bedrijfszorgsysteem omvat de volgende operationele activiteiten: opdrachtvastlegging, ontwerp, werkvoorbereiding, inkoop, opslag, expeditie, productie, uitvoering, facturatie en nazorg.
+In het bedrijfszorgsysteem van DAMSTEEGT/CS/BdE, opgesteld conform de NEN-EN-ISO 9001, NEN-EN 1090-1, VCA en CO2-Prestatieladder, hebben alle werknemers hun eigen verantwoordelijkheid inzake het op peil houden van de kwaliteit van de geleverde diensten en/of producten. Het bedrijfszorgsysteem omvat de volgende operationele activiteiten: opdrachtvastlegging, ontwerp, werkvoorbereiding, inkoop, opslag, expeditie, productie, uitvoering, facturatie en nazorg.
 
 
 5.	Bedrijfshandboek
