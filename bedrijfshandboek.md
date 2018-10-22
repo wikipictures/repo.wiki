@@ -41,8 +41,7 @@ Zodat:
  
 4.	Activiteiten
 
-In het bedrijfszorgsysteem van DAMSTEEGT/CS/BdE, opgesteld conform de NEN-EN-ISO 9001, NEN-EN 1090-1, VCA en CO2-Prestatieladder, hebben alle werknemers hun eigen verantwoordelijkheid inzake het op peil houden van de kwaliteit van de geleverde diensten en/of producten. Het bedrijfszorgsysteem omvat de volgende operationele activiteiten: opdrachtvastlegging, ontwerp, werkvoorbereiding, inkoop, opslag, expeditie, productie, uitvoering, facturatie en nazorg.
-
+ In het bedrijfszorgsysteem van DAMSTEEGT/CS/BdE, opgesteld conform de NEN-EN-ISO 9001, NEN-EN 1090-1, VCA en CO2-Prestatieladder, hebben alle werknemers hun eigen verantwoordelijkheid inzake het op peil houden van de kwaliteit van de geleverde diensten en/of producten. Het bedrijfszorgsysteem omvat de volgende operationele activiteiten: opdrachtvastlegging, ontwerp, werkvoorbereiding, inkoop, opslag, expeditie, productie, uitvoering, facturatie en nazorg.
 
 5.	Bedrijfshandboek
 
@@ -59,7 +58,7 @@ In het bedrijfszorgsysteem van DAMSTEEGT/CS/BdE, opgesteld conform de NEN-EN-ISO
 
 7.	Middelen
 
-De Directie stelt middelen (personeel, infrastructuur en werkomgeving) beschikbaar voor het bedrijfszorgsysteem en de verhoging van de klanttevredenheid. DAMSTEEGT/CS/BdE beschikt derhalve over de benodigde infrastructuur en werkomgeving om te voldoen aan de producteisen. De Directie draagt er zorg voor dat de infrastructuur en werkomgeving zodanig onderhouden worden dat dit blijvend het geval is.
+ De Directie stelt middelen (personeel, infrastructuur en werkomgeving) beschikbaar voor het bedrijfszorgsysteem en de verhoging van de klanttevredenheid. DAMSTEEGT/CS/BdE beschikt derhalve over de benodigde infrastructuur en werkomgeving om te voldoen aan de producteisen. De Directie draagt er zorg voor dat de infrastructuur en werkomgeving zodanig onderhouden worden dat dit blijvend het geval is.
 
 
 8.	Beheersing kwaliteitsnormen, VCA-richtlijnen en -instructies
@@ -69,11 +68,11 @@ De Directie stelt middelen (personeel, infrastructuur en werkomgeving) beschikba
  
 9.	Referenties
 
-	Voor de praktische uitvoering van het bedrijfszorgsysteem gelden de volgen¬de referenties:
-	NEN-EN-ISO 9001:2015		Kwaliteitsmanagementsystemen - Eisen
-	VGM Checklist Aannemers (VCA**);	versie 2008/5.1
-	NEN-EN 1090-1&2		Het vervaardigen van staal- en aluminiumconstructies
-	Handboek CO2-Prestatieladder			versie 3.0 d.d. 10 juni 2015
+ 	Voor de praktische uitvoering van het bedrijfszorgsysteem gelden de volgen¬de referenties:
+ 	NEN-EN-ISO 9001:2015		Kwaliteitsmanagementsystemen - Eisen
+ 	VGM Checklist Aannemers (VCA);	versie 2008/5.1
+ 	NEN-EN 1090-1&2		Het vervaardigen van staal- en aluminiumconstructies
+ 	Handboek CO2-Prestatieladder			versie 3.0 d.d. 10 juni 201**5
 
 
 
