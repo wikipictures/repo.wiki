@@ -12,17 +12,68 @@ OPZET VAN HET BEDRIJFSZORGSYSTEEM
 1.	Doel
 
 	Het doel van het bedrijfszorgsysteem is:
-	 	het verschaffen van een kader en richtlijnen, gebaseerd op de norm NEN-EN ISO 9001: 2015 voor de prak¬tische uitvoe¬ring en verwezen¬lijking van het kwali¬teits¬be¬leid, zoals weerge¬geven in de Beleidsver¬kla¬ring (AD-01-03);
+	 	het verschaffen van een kader en richtlijnen, gebaseerd op de norm NEN-EN ISO 9001: 2015 voor de praktische uitvoering en verwezenlijking van het kwaliteitsbeleid, zoals weergegeven in de Beleidsverklaring (AD-01-03);
 	-	het verschaffen van een kader en richtlijnen, gebaseerd op de norm NEN-EN 1090-1 voor de praktische uitvoering en verwezenlijking van het Factory Production Control-systeem, zoals weergegeven in het FPC-handboek;
-	-	het realiseren van een continu proces voor kwaliteitsverbe¬tering;
-	 	het verschaffen van een kader en richtlijnen, gebaseerd op de VGM Checklist Aanne¬mers (VCA**); versie 2008/5.1, voor de prak¬tische uitvoe¬ring en verwezenlijking van het VGM-beleid, zoals weerge¬geven in de Beleidsver¬kla¬ring;
-	-	het realiseren van een continu proces van VGM-zorgverbete¬ring.
-	-	het verschaffen van een kader en richtlijnen, gebaseerd op het Handboek CO2-Prestatieladder versie 3.0 d.d. 10 juni 2015, voor de prak¬tische uitvoe¬ring en verwezenlijking van het CO2-beleid, zoals weerge¬geven in de Beleidsver¬kla¬ring (AD-01-038);
+	-	het realiseren van een continu proces voor kwaliteitsverbetering;
+	 	het verschaffen van een kader en richtlijnen, gebaseerd op de VGM Checklist Aannemers (VCA**); versie 2008/5.1, voor de praktische uitvoering en verwezenlijking van het VGM-beleid, zoals weergegeven in de Beleidsverklaring;
+	-	het realiseren van een continu proces van VGM-zorgverbetering.
+	-	het verschaffen van een kader en richtlijnen, gebaseerd op het Handboek CO2-Prestatieladder versie 3.0 d.d. 10 juni 2015, voor de praktische uitvoering en verwezenlijking van het CO2-beleid, zoals weergegeven in de Beleidsverklaring (AD-01-038);
 	-	het realiseren van een continu proces van CO2-reductie.
 
-	Het bedrijfszorgsysteem wordt beschreven in het Bedrijfshand¬boek.
+	Het bedrijfszorgsysteem wordt beschreven in het Bedrijfshandboek.
 	Het doel van het Bedrijfshandboek is:
-	-	het beschrijven van het beleid, de bedrijfs¬proce¬dures en werkvoorschriften, de organisa¬tie, de managementstruc¬tuur en het rapportage¬systeem.
+	-	het beschrijven van het beleid, de bedrijfsprocedures en werkvoorschriften, de organisatie, de managementstructuur en het rapportagesysteem.
+Zodat:
+	-	op eenduidige en begrijpelijke wijze informatie aan iedere medewerker verschaft kan worden over zaken als organisatie, procedures, instructies, formulieren, et cetera;
+	-	aan derden het bewijs kan worden geleverd dat er volgens de NEN-EN-ISO 9000 en NEN-EN 1090-1-systematieken aan kwaliteitszorg volgens de VCA-systematiek aan VGM wordt gedaan en volgens de CO2-Prestatieladder, CO2-reductie verwezenlijkt wordt;
+	-	de Directie een managementmiddel heeft om de situatie met betrekking tot kwaliteit, VGM en CO2-reductie in het kader van risico, kosten- en baten overwegingen te optimaliseren en te beheersen.
+
+
+2.	Toepas¬singsgebied
+
+	Het bedrijfszorgsysteem is van toepassing op alle activiteiten van Aannemersbedrijf Damsteegt B.V., Composite Structures B.V., Damsteegt Metaal B.V., Damsteegt Beton B.V. en Balance d’eau B.V. (nader te noemen: DAMSTEEGT/CS/BdE). Voor een beschrijving van de Scope wordt verwezen naar AD-01-07. 
+
+
+3.	Afwijken van het bedrijfszorgsysteem
+
+	Indien er (in relatie tot een product, project of contract) wordt afgeweken van het in dit Bedrijfshandboek omschreven bedrijfszorgsysteem, wordt er een kwaliteitsplan opgesteld waarin de afwijkingen ten opzichte van het vigerend Bedrijfshandboek worden vastgelegd.
+
+ 
+4.	Activiteiten
+
+	In het bedrijfszorgsysteem van DAMSTEEGT/CS/BdE, opgesteld conform de NEN-EN-ISO 9001, NEN-EN 1090-1, VCA** en CO2-Prestatieladder, hebben alle werknemers hun eigen verantwoordelijkheid inzake het op peil houden van de kwaliteit van de geleverde diensten en/of producten. Het bedrijfszorgsysteem omvat de volgende operationele activiteiten: opdrachtvastlegging, ontwerp, werkvoorbereiding, inkoop, opslag, expeditie, productie, uitvoering, facturatie en nazorg.
+
+
+5.	Bedrijfshandboek
+
+	Om aan de gestelde eisen te kunnen beantwoorden zijn voor de genoemde activiteiten schriftelijke procedures en werkinstructies vastgelegd in het Bedrijfshandboek. Door het gebruik van deze procedures en werkinstructies wordt een doeltreffende invoering en toepassing van het bedrijfszorgsysteem bewerkstelligd.
+	Om de leesbaarheid te verhogen, is in dit handboek overal de mannelijke vorm (hij, e.d.) geschreven, er wordt dan altijd zowel de mannelijke als de vrouwelijke vorm (hij/zij e.d.) bedoeld.
+
+
+6.	Directievertegenwoordiger/Kwaliteitsfunctionaris/VGM-coördinator/Preventiemedewerker
+
+	Ten aanzien van kwaliteits- en VGM-aangelegenheden, zowel intern als extern, is de Directie vertegenwoordigd door de Directievertegenwoordiger. De Directievertegenwoordiger van DAMSTEEGT/CS/BdE is de heer Gerrit Damsteegt. De Directievertegenwoordiger heeft de verantwoordelijkheid en de bevoegdheid om te bewerkstelligen dat het bewustzijn van de eisen van klanten binnen de gehele organisatie wordt bevorderd; hij stimuleert een klantgerichte houding en promoot en zorgt voor klantgericht werken.
+	Daarnaast is er een Kwaliteitsfunctionaris die binnen het bedrijf een onafhankelijke positie heeft en rechtstreeks valt onder en rapporteert aan de Directie (zie verder AD-01-09 Organisatieschema en AD-01-06 Functies, taken en verantwoordelijkheden).
+	Ten aanzien van VGM-aangelegenheden, zowel intern als extern, is de Directie vertegenwoordigd door de VGM-coördinator. Deze heeft binnen het bedrijf een onafhankelijke positie en valt rechtstreeks onder en rapporteert aan de Directie (zie verder AD-01-09 Organisatieschema en AD-01-06 Functies, taken en verantwoordelijk¬he¬den). De VGM-coördinator is tevens aangesteld als Preventiemedewerker.
+
+
+7.	Middelen
+
+De Directie stelt middelen (personeel, infrastructuur en werkomgeving) beschikbaar voor het bedrijfszorgsysteem en de verhoging van de klanttevredenheid. DAMSTEEGT/CS/BdE beschikt derhalve over de benodigde infrastructuur en werkomgeving om te voldoen aan de producteisen. De Directie draagt er zorg voor dat de infrastructuur en werkomgeving zodanig onderhouden worden dat dit blijvend het geval is.
+
+
+8.	Beheersing kwaliteitsnormen, VCA-richtlijnen en -instructies
+
+	De Kwaliteitsfunctionaris controleert regelmatig en minimaal één maal per jaar (bij een audit) of de door DAMSTEEGT/CS/BdE in gebruik zijnde kwaliteitsnormen en -instructies alsmede de in gebruik zijnde VCA-richtlijnen en -instructies nog up-to-date zijn. Registratie vindt plaats op het Overzicht externe documenten en software (AD-05-16). Daarbij wordt ook geverifieerd of het bedrijfszorgsysteem aanpassing behoeft; zie ook Beleidsverklaring (AD-01-03).
+
+ 
+9.	Referenties
+
+	Voor de praktische uitvoering van het bedrijfszorgsysteem gelden de volgen¬de referenties:
+	NEN-EN-ISO 9001:2015		Kwaliteitsmanagementsystemen - Eisen
+	VGM Checklist Aannemers (VCA**);	versie 2008/5.1
+	NEN-EN 1090-1&2		Het vervaardigen van staal- en aluminiumconstructies
+	Handboek CO2-Prestatieladder			versie 3.0 d.d. 10 juni 2015
 
 
 
