@@ -65,8 +65,8 @@ Zodat:
 
 	De Kwaliteitsfunctionaris controleert regelmatig en minimaal één maal per jaar (bij een audit) of de door DAMSTEEGT/CS/BdE in gebruik zijnde kwaliteitsnormen en -instructies alsmede de in gebruik zijnde VCA-richtlijnen en -instructies nog up-to-date zijn. Registratie vindt plaats op het Overzicht externe documenten en software (AD-05-16). Daarbij wordt ook geverifieerd of het bedrijfszorgsysteem aanpassing behoeft; zie ook Beleidsverklaring (AD-01-03).
 
- 
-9.	Referenties
+###  
+### 9.	Referenties
 
 Voor de praktische uitvoering van het bedrijfszorgsysteem gelden de volgen¬de referenties:
 NEN-EN-ISO 9001:2015		Kwaliteitsmanagementsystemen - Eisen
