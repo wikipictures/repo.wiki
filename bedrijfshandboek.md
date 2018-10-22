@@ -40,9 +40,9 @@ Zodat:
 
  
 4.	Activiteiten
-
-  In het bedrijfszorgsysteem van DAMSTEEGT/CS/BdE, opgesteld conform de NEN-EN-ISO 9001, NEN-EN 1090-1, VCA en CO2-Prestatieladder, hebben alle werknemers hun eigen verantwoordelijkheid inzake     het op peil houden van de kwaliteit van de geleverde diensten en/of producten. Het bedrijfszorgsysteem omvat de volgende operationele activiteiten: opdrachtvastlegging, ontwerp, werkvoorbereiding, inkoop, opslag, expeditie, productie, uitvoering, facturatie en nazorg.
-
+* 
+*   In het bedrijfszorgsysteem van DAMSTEEGT/CS/BdE, opgesteld conform de NEN-EN-ISO 9001, NEN-EN 1090-1, VCA en CO2-Prestatieladder, hebben alle werknemers hun eigen verantwoordelijkheid inzake     het op peil houden van de kwaliteit van de geleverde diensten en/of producten. Het bedrijfszorgsysteem omvat de volgende operationele activiteiten: opdrachtvastlegging, ontwerp, werkvoorbereiding, inkoop, opslag, expeditie, productie, uitvoering, facturatie en nazorg.
+* 
 5.	Bedrijfshandboek
 
 	Om aan de gestelde eisen te kunnen beantwoorden zijn voor de genoemde activiteiten schriftelijke procedures en werkinstructies vastgelegd in het Bedrijfshandboek. Door het gebruik van deze procedures en werkinstructies wordt een doeltreffende invoering en toepassing van het bedrijfszorgsysteem bewerkstelligd.
