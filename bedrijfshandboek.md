@@ -39,7 +39,7 @@ Zodat:
 	Indien er (in relatie tot een product, project of contract) wordt afgeweken van het in dit Bedrijfshandboek omschreven bedrijfszorgsysteem, wordt er een kwaliteitsplan opgesteld waarin de afwijkingen ten opzichte van het vigerend Bedrijfshandboek worden vastgelegd.
 
  
-4. Activiteiten
+	 4. Activiteiten
  
    In het bedrijfszorgsysteem van DAMSTEEGT/CS/BdE, opgesteld conform de NEN-EN-ISO 9001, NEN-EN 1090-1, VCA en CO2-Prestatieladder, hebben alle werknemers hun eigen verantwoordelijkheid inzake     het op peil houden van de kwaliteit van de geleverde diensten en/of producten. Het bedrijfszorgsysteem omvat de volgende operationele activiteiten: opdrachtvastlegging, ontwerp, werkvoorbereiding, inkoop, opslag, expeditie, productie, uitvoering, facturatie en nazorg.
  
