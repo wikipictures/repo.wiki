@@ -2,9 +2,31 @@
 <!-- SUBTITLE: A quick summary of Bedrijfshandboek -->
 
 # Bedrijfshandboek
-[Ad 00 00 Blanco Document Rev 0](/uploads/ad-00-00-blanco-document-rev-0.docx "Ad 00 00 Blanco Document Rev 0")
+## Inhoudsopgaven
 [Ad 01 01 Inhoudsopgave Rev 30 Ondertekend Directie](/uploads/ad-01-01-inhoudsopgave-rev-30-ondertekend-directie.pdf "Ad 01 01 Inhoudsopgave Rev 30 Ondertekend Directie")
-[Ad 01 01 Inhoudsopgave Rev 30](/uploads/ad-01-01-inhoudsopgave-rev-30.docx "Ad 01 01 Inhoudsopgave Rev 30")
+
+### Algemeen
+OPZET VAN HET BEDRIJFSZORGSYSTEEM
+
+
+1.	Doel
+
+	Het doel van het bedrijfszorgsysteem is:
+	 	het verschaffen van een kader en richtlijnen, gebaseerd op de norm NEN-EN ISO 9001: 2015 voor de prak¬tische uitvoe¬ring en verwezen¬lijking van het kwali¬teits¬be¬leid, zoals weerge¬geven in de Beleidsver¬kla¬ring (AD-01-03);
+	-	het verschaffen van een kader en richtlijnen, gebaseerd op de norm NEN-EN 1090-1 voor de praktische uitvoering en verwezenlijking van het Factory Production Control-systeem, zoals weergegeven in het FPC-handboek;
+	-	het realiseren van een continu proces voor kwaliteitsverbe¬tering;
+	 	het verschaffen van een kader en richtlijnen, gebaseerd op de VGM Checklist Aanne¬mers (VCA**); versie 2008/5.1, voor de prak¬tische uitvoe¬ring en verwezenlijking van het VGM-beleid, zoals weerge¬geven in de Beleidsver¬kla¬ring;
+	-	het realiseren van een continu proces van VGM-zorgverbete¬ring.
+	-	het verschaffen van een kader en richtlijnen, gebaseerd op het Handboek CO2-Prestatieladder versie 3.0 d.d. 10 juni 2015, voor de prak¬tische uitvoe¬ring en verwezenlijking van het CO2-beleid, zoals weerge¬geven in de Beleidsver¬kla¬ring (AD-01-038);
+	-	het realiseren van een continu proces van CO2-reductie.
+
+	Het bedrijfszorgsysteem wordt beschreven in het Bedrijfshand¬boek.
+	Het doel van het Bedrijfshandboek is:
+	-	het beschrijven van het beleid, de bedrijfs¬proce¬dures en werkvoorschriften, de organisa¬tie, de managementstruc¬tuur en het rapportage¬systeem.
+
+
+
+
 [Ad 01 02 Opzet Bedrijfszorgsysteem Rev 12](/uploads/ad-01-02-opzet-bedrijfszorgsysteem-rev-12.docx "Ad 01 02 Opzet Bedrijfszorgsysteem Rev 12")
 [Ad 01 03 Beleidsverklaring Ondertekend Directie](/uploads/ad-01-03-beleidsverklaring-ondertekend-directie.pdf "Ad 01 03 Beleidsverklaring Ondertekend Directie")
 [Ad 01 03 Beleidsverklaring Rev 10](/uploads/ad-01-03-beleidsverklaring-rev-10.docx "Ad 01 03 Beleidsverklaring Rev 10")
